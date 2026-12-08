@@ -65,6 +65,28 @@ li + li { margin-top: 10px; }
 .project-row h3 { margin: 0 0 8px; }
 .project-row p { color: var(--muted); margin: 0; }
 .project-row > a { flex-shrink: 0; }
+.catalog-intro { max-width: 800px; }
+.catalog-intro h1 { max-width: 22ch; }
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  scroll-margin-top: 24px;
+}
+.catalog-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.catalog-card h2 { margin-bottom: 12px; overflow-wrap: anywhere; text-wrap: pretty; }
+.catalog-card p { color: var(--muted); margin-bottom: 16px; }
+.catalog-card p strong { color: var(--text); }
+.catalog-card .catalog-meta { margin-bottom: 9px; font-size: .9rem; }
+.catalog-card .actions { margin-top: auto; padding-top: 5px; gap: 10px 20px; }
+.catalog-card .actions a { display: inline-flex; align-items: center; min-height: 44px; }
 .reading { max-width: 74ch; }
 .reading h2 { margin-top: 48px; font-size: 1.6rem; }
 .reading h3 { margin-top: 32px; }
@@ -84,7 +106,7 @@ li + li { margin-top: 10px; }
 .foot { border-top: 1px solid var(--line); padding-block: 28px 34px; color: var(--muted); font-size: .9rem; }
 .foot .shell { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
 .foot p { margin: 0; max-width: 68ch; }
-.foot-links { display: flex; gap: 22px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 10px 22px; }
 .foot a { color: var(--muted); }
 @media (max-width: 760px) {
   .shell { width: calc(100% - 40px); }
@@ -96,6 +118,7 @@ li + li { margin-top: 10px; }
   .facts > div { display: grid; grid-template-columns: 1fr 1.3fr; gap: 12px; padding-block: 12px; }
   .facts dd { margin: 0; }
   .project-row { flex-direction: column; }
+  .catalog { grid-template-columns: 1fr; gap: 16px; }
   .policy-layout { grid-template-columns: 1fr; gap: 24px; }
   .contents { position: static; border-bottom: 1px solid var(--line); padding-bottom: 18px; }
   .contents ul { columns: 2; column-gap: 24px; }
