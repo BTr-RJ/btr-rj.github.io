@@ -1,93 +1,46 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy policy for HD Remix Enhanced by BTr-RJ.">
-  <meta name="theme-color" content="#15191f">
-  <title>Privacy policy — HD Remix Enhanced</title>
-  <link rel="canonical" href="https://btr-recomps.com.br/hdremixenhanced/privacy/">
-  <link rel="icon" href="../../assets/hdremix-enhanced.png" type="image/png">
-  <link rel="stylesheet" href="../../site.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="masthead"><div class="shell">
-    <a class="brand" href="../../" aria-label="BTr-RJ home"><img src="../../assets/mark.svg" width="36" height="36" alt="">BTr-RJ</a>
-    <nav aria-label="Main navigation"><a href="../">HD Remix Enhanced</a><a href="./" aria-current="page">Privacy</a></nav>
-  </div></header>
-  <main class="shell" id="main">
-    <h1>HD Remix Enhanced Privacy Policy</h1>
-    <p class="updated">Last updated <time datetime="2026-12-12">December 12, 2026</time></p>
-    <div class="policy-layout">
-      <details class="contents" open>
-        <summary>On this page</summary>
-        <ul>
-          <li><a href="#contact-information">Developer and contact</a></li>
-          <li><a href="#eos">Epic Online Services</a></li>
-          <li><a href="#information">Sign-in and account data</a></li>
-          <li><a href="#multiplayer">Friends and online play</a></li>
-          <li><a href="#ranked">Ranked and leaderboards</a></li>
-          <li><a href="#communication">Text and voice chat</a></li>
-          <li><a href="#local">Device files and logs</a></li>
-          <li><a href="#website">Website and updates</a></li>
-          <li><a href="#support">Support records</a></li>
-          <li><a href="#requests">Access, correction and deletion</a></li>
-        </ul>
-      </details>
-      <article class="reading" id="introduction">
-        <h2 id="contact-information">Developer and contact</h2>
-        <p><strong>BTr-RJ</strong> develops and maintains HD Remix Enhanced and handles privacy requests for the project. This policy covers the application on Windows, Linux and Android, the project website, updates and support. Email <a href="mailto:peixeurb21@gmail.com?subject=HD%20Remix%20Enhanced%20privacy%20request">peixeurb21@gmail.com</a> for privacy inquiries or requests.</p>
-
-        <h2 id="eos">Epic Online Services</h2>
-        <p>HD Remix Enhanced integrates Epic Online Services (EOS) for account authentication, multiplayer connectivity, matchmaking, social features, rankings and voice chat. This policy describes the data handling practices of HD Remix Enhanced and BTr-RJ.</p>
-        <p><a href="https://legal.epicgames.com/epicgames/privacy-policy">Epic Games Privacy Policy</a></p>
-
-        <h2 id="information">Sign-in and account data</h2>
-        <p>You can play offline without signing in. When you choose online play, the application initiates sign-in through the Epic Account Portal or attempts to reuse saved sign-in credentials through the EOS SDK. The application receives your Epic Account ID and display name and submits your Epic ID token to EOS Connect to obtain your Product User ID (PUID). We use these identifiers to recognize your account, connect you to online features and associate your Ranked progress with your player profile.</p>
-        <p>The application requests basic profile, friends list, presence and country permissions. Our profile code uses the account ID and display name for identification. BTr-RJ keeps no separate records of country, language, linked-account display names or blocked players. The application uses the Account Portal for password entry. BTr-RJ does not ask you to send your password.</p>
-        <p>The launcher writes the last signed-in display name and Epic Account ID to your device. On supported devices the application attempts to reuse locally cached sign-in credentials on later starts until you clear them or a new sign-in is needed. On desktop, <strong>Online → Sign out</strong> queues a request to clear saved sign-in at the next online start. See <a href="#local">Device files and logs</a> for local cleanup and <a href="#requests">Access, correction and deletion</a> for online data.</p>
-
-        <h2 id="multiplayer">Friends, matchmaking and online play</h2>
-        <p>The application queries EOS for friends, their account IDs, display names, availability and join information where available. It sends account IDs to EOS to look up associated PUIDs for invitations. The application sends your online status to EOS and, depending on your presence settings and room state, also sends activity and room join information. Friends can see the presence information and joining options the application makes available.</p>
-        <p>To find, create, join and invite players to matches, the application sends and receives PUIDs, lobby and invitation IDs, room membership, display names, room settings, availability and session identifiers through EOS. Searchable rooms may show their details to other players. Ranked rooms use ratings for matchmaking. Tournament rooms use lobby attributes to share participants, pairings and results with players.</p>
-        <p>The application sends gameplay inputs and synchronization data to the other player using EOS peer-to-peer networking. Online connections use IP addresses and connection metadata. Direct connections can expose your IP address to the other player. The application can send match traffic through EOS Relay and can measure latency or show the connection route. We use these data to connect players and keep gameplay synchronized.</p>
-        <p>Our application uses social, lobby, tournament and connection state while the corresponding feature is active. BTr-RJ keeps no separate central history of those activities. Local files and diagnostic logs can remain after the session.</p>
-
-        <h2 id="ranked">Ranked and leaderboards</h2>
-        <p>The application uses match identifiers, outcomes and each player’s rating and counters to score eligible Ranked fights. It exchanges rating, counter and result information with the other player to reconcile the match, and submits your updated Elo rating and changes in wins, losses and scored matches to EOS Stats under your PUID. The application reads EOS Leaderboards and related statistics to show other players your rank, display name, rating, wins and losses. Casual and Tournament results do not count toward the Ranked standings.</p>
-        <p>The application uses the PUID as your online product identity between sessions. BTr-RJ uses EOS Stats and Leaderboards to keep the project’s Ranked progression between sessions for scoring, matchmaking and standings. BTr-RJ has set no automatic expiry for these Ranked records. You can request access, correction or deletion of your Ranked data using the procedure below.</p>
-        <p>The application keeps a Ranked ledger on your device to reconcile results and prevent duplicate scoring. It can contain your PUID, match ID, time, submission status, opponent’s rating and your before-and-after statistics. The active ledger saves up to 200 entries without a time-based expiry. A copy set aside after an account or deployment change can remain until removed.</p>
-
-        <h2 id="communication">Text and voice chat</h2>
-        <p>When you send a chat message, the application transmits the text to the connected player using EOS P2P and displays it in the active room. The application keeps a short room history in memory. It also passes messages between game components through local files, which it ordinarily removes after reading. Unread files can remain after the room or application closes. BTr-RJ keeps no separate central text transcript.</p>
-        <p>In supported non-Ranked rooms, the application sends microphone audio through EOS RTC to voice participants when you turn on transmission. The application starts microphone input muted and offers voice and microphone controls, including push-to-talk where available. You can disable voice or change your device’s microphone permission. Our application uses the audio during the voice session and does not write voice recordings to its files. Local voice diagnostics can record join, leave and error events.</p>
-
-        <h2 id="local">Device files and logs</h2>
-        <p>The launcher reads the game package and title update you select and keeps the files needed to run them on your device. The application also keeps saves, controls, preferences, caches and diagnostic files locally. Logs can include timestamps, versions, technical and connection details, local paths, and player or session identifiers. We use these files to run the application or diagnose issues. BTr-RJ receives diagnostic copies when you choose to send them to us.</p>
-        <p>Local files remain until you or the application remove them. On desktop, the launcher tries to keep the five newest online session folders when it starts a new session. Other logs and exported copies can remain until removed. On desktop, close the application and launcher and remove the relevant data, cache or log files from the portable <code>user_data</code> folder or the app’s platform data directory. On Android, use the app’s storage settings to clear app data and remove any exported files separately. Back up files you want to keep. Use the request procedure for existing online records, including after clearing app data or uninstalling.</p>
-
-        <h2 id="website">Website and updates</h2>
-        <p>BTr-RJ publishes this site on GitHub Pages. Visiting the site sends GitHub your IP address, requested URL and browser request headers. BTr-RJ does not use BTr-RJ accounts, analytics scripts, tracking cookies or forms on this site, and keeps no separate copy of hosting access logs.</p>
-        <p>The application requests release information and downloads from GitHub over HTTPS. Those requests send network information and request details, including the desktop updater name and version or the Android updater name. The updater uses these requests to find and retrieve compatible releases. It verifies signatures and file hashes before installing and can keep staged downloads and diagnostics on the device. The updater does not attach your Epic identity, Ranked data or saves to update requests. Desktop setup can also request required build tools or runtime components from their download providers.</p>
-        <p>For requests about GitHub hosting or download records, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. Content you choose to post on a public GitHub issue is visible to anyone.</p>
-
-        <h2 id="support">Support and privacy correspondence</h2>
-        <p>When you email us, BTr-RJ receives your email address, message and any attachments or other details you provide. We use Gmail to keep that correspondence and use it to reply, investigate the issue or handle your privacy request. We keep correspondence while it is needed to resolve and follow up on the request. We may keep relevant records longer where needed for a security issue or a legal obligation. We keep a limited record of privacy requests and outcomes for as long as needed to document our response and handle follow-up. We may disclose relevant project data where applicable law requires it.</p>
-
-        <h2 id="requests">Access, correction and deletion</h2>
-        <p id="rights">You can ask BTr-RJ to confirm what project data we hold, provide a copy, correct it or delete it. Depending on applicable law, you may also have rights to restrict or object to processing, obtain portable data or complain to your data protection authority.</p>
-        <ol>
-          <li>Email <a href="mailto:peixeurb21@gmail.com?subject=HD%20Remix%20Enhanced%20privacy%20request">peixeurb21@gmail.com</a> with the subject <strong>HD Remix Enhanced privacy request</strong>. Tell us what you want us to do and which information it concerns. For online play, include your display name if you know it. Please keep the request private and leave out passwords, login codes and authentication tokens.</li>
-          <li>BTr-RJ checks which records the request concerns and may ask for the minimum additional information needed to verify your identity. We use a private channel to follow up and explain the scope and status of the request.</li>
-          <li>For a verified request about project progression or other product data available through EOS, BTr-RJ requests a product-level export or deletion through the EOS administration tools, as applicable. Deleting this product’s progression can remove your Ranked record. For corrections, we review the record, correct what we control and seek help through EOS support for project data we cannot edit directly. We tell you what we could complete and what remains outstanding.</li>
-          <li>We handle relevant support records in our control separately. If your request concerns files on your device, we can guide you through the local cleanup. You can manage your sign-in permission using <a href="https://www.epicgames.com/account/connections#apps">Epic account settings for linked apps</a>. A request to BTr-RJ applies to HD Remix Enhanced project data.</li>
-        </ol>
-        <p id="changes">We update this policy and the date above when the project’s data practices change.</p>
-        <p class="contact" id="contact"><a href="mailto:peixeurb21@gmail.com?subject=HD%20Remix%20Enhanced%20privacy%20request">peixeurb21@gmail.com</a></p>
-      </article>
-    </div>
-  </main>
-  <footer class="foot"><div class="shell"><p>BTr-RJ · Independent game recompilation projects.</p><div class="foot-links"><a href="../">HD Remix Enhanced</a><a href="#contact">Privacy contact</a></div></div></footer>
-</body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="How BTr-RJ handles HD Remix Enhanced website, application and support data."><meta name="theme-color" content="#15191f"><title>Privacy policy — HD Remix Enhanced</title><link rel="canonical" href="https://btr-recomps.com.br/hdremixenhanced/privacy/"><link rel="icon" type="image/svg+xml" href="../../assets/mark.svg"><link rel="stylesheet" href="../../site.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="masthead"><div class="shell"><a class="brand" href="../../" aria-label="BTr-RJ home"><img src="../../assets/mark.svg" width="36" height="36" alt="">BTr-RJ</a><nav aria-label="Main navigation"><a href="../">HD Remix Enhanced</a><a href="../../support/">Support</a><a href="./" aria-current="page">Privacy</a></nav></div></header>
+<main class="shell" id="main"><h1>HD Remix Enhanced Privacy Policy</h1><p class="updated">Updated <time datetime="2026-12-15">December 15, 2026</time></p>
+<div class="policy-layout"><details class="contents" open><summary>On this page</summary><ul><li><a href="#maintainer">Maintainer and scope</a></li><li><a href="#website">Website visits</a></li><li><a href="#local">Local game data</a></li><li><a href="#online">Online features</a></li><li><a href="#support">Support requests</a></li><li><a href="#sharing">Data sharing</a></li><li><a href="#retention">Retention</a></li><li><a href="#rights">Your choices and rights</a></li><li><a href="#changes">Policy changes</a></li></ul></details>
+<article class="reading">
+<p>This policy explains the information used by the HD Remix Enhanced website, the application and support provided by its maintainer.</p>
+<span id="contact-information" aria-hidden="true"></span><h2 id="maintainer">Maintainer and scope</h2>
+<p><strong>BTr-RJ</strong> is the independent developer identity used by the maintainer of HD Remix Enhanced. Contact us for support or data-protection inquiries at <a href="mailto:peixeurb21@gmail.com">peixeurb21@gmail.com</a>.</p>
+<p>This policy covers the HD Remix Enhanced website, the application on Windows, Linux and Android, and related updates and support.</p>
+<h2 id="website">Website visits</h2>
+<p>BTr-RJ hosts this static website on GitHub Pages. When you visit, your browser’s requests to GitHub include your IP address, browser information and the requested address. BTr-RJ adds no account system, advertising, analytics scripts, embedded social widgets or tracking cookies to this site. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a></p>
+<h2 id="local">Local game data</h2>
+<p>The launcher uses the original game package and title update that you select to prepare the game on your device. The application can store local profiles, saves, achievement progress, settings, controller mappings, caches and diagnostic logs on your device. These logs can include hardware and software information, timestamps, errors, local file paths, and player, lobby or connection identifiers. We use these files to run the application and diagnose issues. Review diagnostic files before choosing to share them with us.</p>
+<p>The launcher can contact GitHub for release information and downloads and obtain required desktop build tools or runtime components from their download providers. To check for updates and retrieve files, the desktop and Android updaters send network and request information to GitHub, including the requested release or file and an updater identifier. The application can keep staged downloads and update logs on your device.</p>
+<span id="eos" aria-hidden="true"></span><h2 id="online">Online features</h2>
+<span id="information" aria-hidden="true"></span><h3 id="signin">Sign-in and friends</h3>
+<p>When you choose online play, HD Remix Enhanced uses Epic Account Services and Epic Online Services (EOS). The application opens the Account Portal or attempts to reuse saved sign-in on supported devices. It uses your account ID and display name to identify you and sends an authentication token to EOS Connect to obtain the product user ID that it uses across online sessions.</p>
+<p>The application requests these account permissions during sign-in:</p>
+<ul><li><strong>Basic Profile:</strong> the application uses account identity and display-name information to identify players.</li><li><strong>Friends:</strong> the application uses friend account IDs and display names to show friends and send invitations.</li><li><strong>Online Presence:</strong> the application reads friends’ availability and sends your status to EOS. Your presence and room settings determine whether the application also sends activity or room join details that friends can see.</li><li><strong>Country:</strong> the application requests access to account country. BTr-RJ keeps no separate account-country record.</li></ul>
+<p>The application can store your last signed-in display name and account ID on the device. The application uses locally cached sign-in credentials when persistent sign-in is available. BTr-RJ asks for no passwords or authentication tokens by email.</p>
+<p><a href="https://legal.epicgames.com/epicgames/privacy-policy">Epic Games Privacy Policy</a></p>
+<h3 id="multiplayer">Multiplayer and Tournament</h3>
+<p>The application exchanges product user IDs, display names, lobby membership and settings, invitation and session identifiers, and connection details with EOS and other players to find, join and run matches. Players searching public rooms can see room information. The application uses network addresses, latency and route details to connect players and diagnose connections. It sends gameplay inputs and synchronization data to the other player over EOS peer-to-peer networking, directly or through EOS Relay. Other players can see your IP address in a direct connection. In Tournament rooms, the application shares participant names and identifiers, pairings and results with room members through EOS lobby data to run the bracket.</p>
+<h3 id="ranked">Ranked and leaderboards</h3>
+<p>In eligible Ranked matches, the application uses the match ID, result and player ratings and counters to calculate scores. It exchanges results, ratings and counters with the opponent to reconcile the match and sends your rating and changes to win, loss and scored-match counts to EOS Stats under your product user ID. It reads EOS Leaderboards and statistics and can show other players your display name, rank, Elo rating, wins and losses. The application scores only eligible Ranked matches for those standings.</p>
+<p>The application also keeps a Ranked ledger on your device to reconcile submissions and prevent duplicate scoring. It can contain your product user ID, match IDs, times, submission status, the opponent’s rating and your statistics before and after the match.</p>
+<h3 id="communication">Text and voice chat</h3>
+<p>When you send a text message, the application sends the message to the connected player through EOS peer-to-peer networking and displays it in the room. The application holds a short message history in memory and uses temporary local files to pass messages between game components.</p>
+<p>In supported non-Ranked rooms, the application sends microphone audio to voice participants through EOS real-time communications when you enable transmission. The application starts the microphone muted and provides voice controls, including push-to-talk where available. It can use the names and identifiers of your audio devices to let you choose a microphone and audio output. On Android, you can also manage microphone access in the device’s app settings. BTr-RJ’s application uses audio during the voice session. Its local diagnostics can include voice join, leave and error events.</p>
+<h2 id="support">Support requests</h2>
+<p>If you email the maintainer, BTr-RJ receives your email address, message and any hardware details or attachments you choose to send. We use this information to investigate, reply and handle privacy or security requests. Use email for private reports. If you post a public GitHub issue, other people can see the report and its attachments. Keep passwords, authentication data, original game files and private logs out of public posts.</p>
+<h2 id="sharing">Data sharing</h2>
+<p>BTr-RJ uses EOS to exchange account and online game data for the features above. The application shares session data with hosts and participants, searchable room details with players looking for matches, and leaderboard information with players viewing standings. BTr-RJ uses Gmail for support correspondence and GitHub for website hosting and downloads. BTr-RJ may disclose relevant project information when required by applicable law.</p>
+<h2 id="retention">Retention</h2>
+<ul><li><strong>Local files:</strong> saves, settings, logs and caches remain on your device until you or the application remove them. On desktop, the launcher tries to keep the five newest online session folders when starting a new session. Other logs and exported copies can remain until removed.</li><li><strong>Session data and chat:</strong> the application uses social, lobby, Tournament and connection state during the relevant feature. It usually removes temporary message files after reading them. Unread files and diagnostic logs can remain on the device after you leave. BTr-RJ maintains no separate central session archive or text transcript. The application saves no voice recordings in its own files.</li><li><strong>Account-linked Ranked progress:</strong> BTr-RJ keeps rating and counters for this product between sessions in EOS Stats and Leaderboards so that the application can show standings and match players. BTr-RJ has set no automatic expiry for these records. The on-device Ranked ledger keeps up to 200 active entries. A copy set aside after an account or deployment change can remain until removed.</li><li><strong>Website visits:</strong> BTr-RJ keeps no separate copy of hosting access logs.</li><li><strong>Support:</strong> BTr-RJ keeps correspondence in its Gmail inbox as needed to handle the request and follow-up, or for as long as needed for a security issue or legal obligation. We keep a limited record of privacy requests and outcomes as needed to document the response and handle follow-up.</li></ul>
+<span id="requests" aria-hidden="true"></span><h2 id="rights">Your choices and rights</h2>
+<p>You can play offline without signing in. To manage application authorization, sign in to your Epic account and open <strong>Linked Accounts → Apps</strong>. On desktop, use <strong>Online → Sign out</strong> to queue removal of saved sign-in the next time the application starts online. To remove other desktop files, close the game and launcher and remove the relevant files from the portable <code>user_data</code> folder or the platform app data directory. On Android, open the app’s storage settings to clear app data and remove any exported files separately. Keep a copy of any local files you want to preserve.</p>
+<p>Email <a href="mailto:peixeurb21@gmail.com?subject=HD%20Remix%20Enhanced%20privacy%20request">peixeurb21@gmail.com</a> with the subject <strong>HD Remix Enhanced privacy request</strong> to ask what project data BTr-RJ holds, request a copy, request a correction or ask us to delete it. Describe the request and the account or support conversation it concerns. For an online record, include your display name if you know it. We may ask for the minimum additional information needed to verify that the request concerns your data. Leave out passwords, login codes and authentication tokens.</p>
+<p>BTr-RJ handles support records in its control and uses the product’s administration tools to request an export or deletion of account-linked project data, including Ranked progress. Deleting Ranked data can remove your rating and match counts from the project’s standings. For a disputed score or counter, we review the record and ask for assistance through EOS support if an administrative correction is needed. We tell you what we were able to complete. Use this email procedure for existing online records even after clearing device files or removing account authorization.</p>
+<p>Where applicable law grants additional rights or a right to complain to a data protection authority, those rights remain available.</p>
+<h2 id="changes">Policy changes</h2>
+<p>BTr-RJ updates this page and its date when the project’s relevant data-handling practices change. Contact <a href="mailto:peixeurb21@gmail.com">peixeurb21@gmail.com</a> with questions.</p>
+</article></div></main>
+<footer class="foot"><div class="shell"><p>BTr-RJ · Independent game recompilation projects.</p><div class="foot-links"><a href="../../">Home</a><a href="../../support/">Support</a></div></div></footer></body></html>
